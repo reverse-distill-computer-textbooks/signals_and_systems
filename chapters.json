@@ -1,0 +1,67 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. Signals carry information; systems transform it",
+    "file": "chapters/01-introduction.md",
+    "part": "Signals and LTI"
+  },
+  {
+    "title": "2. Represent waveforms and test system properties",
+    "file": "chapters/02-signals-and-systems.md",
+    "part": "Signals and LTI"
+  },
+  {
+    "title": "3. Predict an entire LTI system from one response",
+    "file": "chapters/03-lti-systems.md",
+    "part": "Signals and LTI"
+  },
+  {
+    "title": "4. Continuous waveforms in the frequency domain",
+    "file": "chapters/04-continuous-fourier.md",
+    "part": "Fourier analysis"
+  },
+  {
+    "title": "5. Spectra of sequences and discrete-time systems",
+    "file": "chapters/05-discrete-fourier.md",
+    "part": "Fourier analysis"
+  },
+  {
+    "title": "6. Select frequencies without losing the signal you want",
+    "file": "chapters/06-filtering.md",
+    "part": "Applications"
+  },
+  {
+    "title": "7. Move information to frequencies or slots that can carry it",
+    "file": "chapters/07-modulation.md",
+    "part": "Applications"
+  },
+  {
+    "title": "8. Know which information survives converting between rates",
+    "file": "chapters/08-sampling.md",
+    "part": "Applications"
+  },
+  {
+    "title": "9. Laplace analysis with convergence",
+    "file": "chapters/09-laplace.md",
+    "part": "Transforms and feedback"
+  },
+  {
+    "title": "10. z-domain analysis for sequences",
+    "file": "chapters/10-z-transform.md",
+    "part": "Transforms and feedback"
+  },
+  {
+    "title": "11. Feedback as an interconnection",
+    "file": "chapters/11-feedback.md",
+    "part": "Transforms and feedback"
+  },
+  {
+    "title": "Appendix A. Split a rational transform into modes",
+    "file": "chapters/appendix-a-partial-fractions.md",
+    "part": "Reference"
+  }
+]
